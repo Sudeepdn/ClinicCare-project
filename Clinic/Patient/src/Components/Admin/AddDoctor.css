@@ -1,0 +1,78 @@
+.add-doctor-page {
+  background: linear-gradient(
+      rgba(240, 248, 255, 0.85),
+      rgba(230, 240, 255, 0.9)
+    ),
+    url("../../assets/bg-clinic.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px 40px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.form-container h2 {
+  color: #004aad;
+  margin-bottom: 25px;
+}
+
+.doctor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.doctor-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-submit {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #1e7e34;
+  transform: scale(1.05);
+}
+
+.form-message {
+  margin-top: 15px;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-back {
+  margin-top: 15px;
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  background-color: #0068ff;
+}

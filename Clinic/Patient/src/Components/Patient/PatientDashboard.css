@@ -1,0 +1,117 @@
+.patient-dashboard {
+  padding: 60px 20px;
+  min-height: 100vh;
+  background: linear-gradient(
+                135deg,
+                rgba(230, 240, 255, 0.6),
+                rgba(247, 251, 255, 0.6)
+              ),
+              url("../../assets/bg-patient.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Dashboard Title */
+.patient-dashboard h2 {
+  color: #0056b3;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 70px;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  justify-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 10px;
+}
+
+/* Individual Card Styling */
+.dashboard-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 290px;
+  border-top: 5px solid #007bff;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover Animation */
+.dashboard-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 123, 255, 0.25);
+  background-color: #f9fbff;
+}
+
+/* Icon Styling */
+.card-icon {
+  font-size: 55px;
+  margin-bottom: 18px;
+  transition: transform 0.3s, color 0.3s;
+  color: #007bff;
+}
+
+.dashboard-card:hover .card-icon {
+  transform: scale(1.15);
+}
+
+/* Card Text */
+.dashboard-card h3 {
+  color: #0056b3;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.dashboard-card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .patient-dashboard {
+    padding: 40px 10px;
+  }
+
+  .patient-dashboard h2 {
+    font-size: 2rem;
+    margin-bottom: 50px;
+  }
+
+  .dashboard-grid {
+    gap: 25px;
+  }
+
+  .dashboard-card {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .patient-dashboard h2 {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+
+  .card-icon {
+    font-size: 45px;
+  }
+}

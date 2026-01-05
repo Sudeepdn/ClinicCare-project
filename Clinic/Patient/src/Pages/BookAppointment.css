@@ -1,0 +1,77 @@
+/* src/Pages/BookAppointment.css */
+
+/* Container box */
+.appointment-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background-color: #f8f9fa;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.appointment-title {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 30px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Labels */
+.appointment-container label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+  color: #333;
+}
+
+/* Inputs and Selects */
+.appointment-container input,
+.appointment-container select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Focus effect */
+.appointment-container input:focus,
+.appointment-container select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Button */
+.appointment-container button {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.appointment-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Success / error message */
+.appointment-message {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.appointment-message.error {
+  color: #dc3545;
+}

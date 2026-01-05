@@ -1,0 +1,72 @@
+.doctor-schedule-container {
+  padding: 40px;
+  background: #f4f8ff;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  color: #004aad;
+  margin-bottom: 20px;
+}
+
+.schedule-table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.schedule-table th {
+  background: #004aad;
+  color: white;
+  padding: 12px;
+}
+
+.schedule-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-badge.confirmed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-badge.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.action-buttons button {
+  margin: 2px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.confirm-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.reject-btn {
+  background-color: #dc3545;
+  color: white;
+}

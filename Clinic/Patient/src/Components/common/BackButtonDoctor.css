@@ -1,0 +1,23 @@
+.back-btn-doctor {
+  background-color: #0077b6;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.2s ease-in-out;
+}
+
+.back-btn-doctor:hover {
+  background-color: #00687a;
+  transform: translateY(-2px);
+}
+.back-btn-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+  padding-left: 20px;
+}

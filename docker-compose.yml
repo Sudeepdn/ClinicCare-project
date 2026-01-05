@@ -1,0 +1,42 @@
+services:
+  mysql:
+    image: mysql:8.0-oracle
+    container_name: clinic-mysql
+    environment:
+      MYSQL_DATABASE: clinicdb
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: clinic
+      MYSQL_PASSWORD: clinic
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: ./Springboot_Clinic_management
+    container_name: clinic-backend
+    ports:
+      - "8080:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://clinic-mysql:3306/clinicdb
+      SPRING_DATASOURCE_USERNAME: clinic
+      SPRING_DATASOURCE_PASSWORD: clinic
+
+  frontend:
+    build: ./Clinic/Patient
+    container_name: clinic-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  mysql_data:

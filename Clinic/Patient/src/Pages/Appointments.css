@@ -1,0 +1,99 @@
+/* ===== Appointments.css ===== */
+
+.patients-container {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f7faff, #eaf1ff);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  color: #004aad;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.loading {
+  font-size: 1.2rem;
+  color: #007bff;
+  margin-top: 50px;
+}
+
+.error {
+  color: #d9534f;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.no-data {
+  font-size: 1.1rem;
+  color: #555;
+  background: #fff3cd;
+  padding: 15px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.patients-table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.patients-table thead {
+  background-color: #004aad;
+  color: white;
+}
+
+.patients-table th,
+.patients-table td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.patients-table tbody tr:hover {
+  background-color: #f2f7ff;
+  transition: 0.3s ease;
+}
+
+/* Status color coding */
+.status {
+  font-weight: 600;
+  text-transform: capitalize;
+  border-radius: 8px;
+  padding: 6px 10px;
+  display: inline-block;
+}
+
+.status.completed {
+  color: #0f5132;
+  background-color: #d1e7dd;
+}
+
+.status.pending {
+  color: #664d03;
+  background-color: #fff3cd;
+}
+
+.status.cancelled {
+  color: #842029;
+  background-color: #f8d7da;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .patients-table {
+    font-size: 0.9rem;
+  }
+
+  .patients-table th,
+  .patients-table td {
+    padding: 8px;
+  }
+}

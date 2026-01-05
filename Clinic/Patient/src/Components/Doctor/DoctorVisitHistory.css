@@ -1,0 +1,131 @@
+/* 🌐 Doctor Visit History Page */
+.doctor-visit-container {
+  padding: 50px 20px;
+  background: linear-gradient(
+      rgba(230, 245, 255, 0.85),
+      rgba(255, 255, 255, 0.9)
+    ),
+    url("../../assets/bg-clinic.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🩺 Page Title */
+.title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* ❌ Error message */
+.text-danger {
+  color: #ff2e2e;
+  font-weight: 600;
+  background-color: rgba(255, 240, 240, 0.8);
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* 📋 Table styling */
+.table {
+  width: 90%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #333;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.table tr:hover {
+  background-color: #eaf3ff;
+  transition: background-color 0.2s ease-in;
+}
+
+/* 💊 Prescription Button */
+.btn {
+  background-color: #0099ff;
+  border: none;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #007acc;
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  background-color: #006bb3;
+  transform: translateY(0);
+}
+
+/* 🧾 No Data Message */
+.doctor-visit-container p {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+  margin-top: 15px;
+}
+
+/* 🧍 Patient cell alignment */
+.table td:first-child {
+  text-align: left;
+  padding-left: 20px;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .doctor-visit-container {
+    padding: 25px 10px;
+  }
+
+  .table {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}

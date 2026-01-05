@@ -1,0 +1,75 @@
+/* 🌟 Prescription Page (Centered Properly) */
+.prescription-page {
+  background: linear-gradient(
+      rgba(240, 248, 255, 0.92),
+      rgba(230, 240, 255, 0.95)
+    ),
+    url("../../assets/bg-clinic.jpg") center/cover no-repeat;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* keeps below navbar */
+  padding-top: 120px; /* space under navbar */
+  padding-bottom: 40px;
+}
+
+/* 🧾 Card Container */
+.prescription-card {
+  width: 95%;
+  max-width: 700px;
+  background: white;
+  padding: 40px 45px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* Title */
+.prescription-card h2 {
+  font-size: 2rem;
+  color: #004aad;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Labels */
+.prescription-card label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #003366;
+}
+
+/* Inputs & Textarea */
+.prescription-card input,
+.prescription-card textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #b9c7d5;
+  border-radius: 10px;
+  font-size: 1rem;
+  margin-bottom: 18px;
+}
+
+.prescription-card textarea {
+  height: 130px; /* Bigger text box */
+}
+
+/* Buttons */
+.btn-submit {
+  background: #004aad;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background: #0068ff;
+  transform: scale(1.05);
+}
